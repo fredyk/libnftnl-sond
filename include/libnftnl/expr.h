@@ -1,6 +1,7 @@
 #ifndef _LIBNFTNL_EXPR_H_
 #define _LIBNFTNL_EXPR_H_
 
+#include <stdio.h>
 #include <stdint.h>
 #include <stdbool.h>
 #include <sys/types.h>
